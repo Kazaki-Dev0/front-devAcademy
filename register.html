@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Cadastro - DevAcademy</title>
+</head>
+<body>
+    <form class="register-form">
+        <h2>Registrar-se</h2>
+        <div class="form-group">
+            <label for="login-nome">Nome</label>
+            <input type="text" id="login-nome" placeholder="Digite seu nome" required>
+        </div>
+
+        <div class="form-group">
+            <label for="login-email">Email</label>
+            <input type="email" id="login-email" placeholder="Digite seu email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="login-password">Senha</label>
+            <input type="password" id="login-password" placeholder="Digite sua senha" required>
+        </div>
+
+        <div class="form-group">
+            <label for="confirm-password">Confirmar Senha</label>
+            <input type="password" id="confirm-password" placeholder="Confirme sua senha" required>
+        </div>
+
+         <div class="form-group">
+            <label for="role">Tipo de Usuário</label>
+            <select id="role" required>
+                <option value="">Selecione um tipo de usuário</option>
+                <option value="Admin">Administrador</option>
+                <option value="Professor">Professor</option>
+                <option value="Aluno">Aluno</option>
+            </select>
+        </div>
+        <button type="submit" id="submit-btn">Registrar-se</button>
+        <div class="toggle-form">Já tem uma conta? <a href="index.html">Faça login</a></div>
+    </form>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
