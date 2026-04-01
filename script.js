@@ -89,11 +89,12 @@ if(registerForm){
     const registerNome = document.getElementById('login-nome');
     const registerEmail = document.getElementById('login-email');
     const registerSenha = document.getElementById('login-password');
-    const registerBtn = document.getElementById('register-btn');
+    const registerBtn = document.getElementById('submit-btn');
     const registerConfirmSenha = document.getElementById('confirm-password');
     const registerRole = document.getElementById('role');
 
     registerForm.addEventListener('submit', async (event) => {
+        console.log('Formulário de registro submetido');
         event.preventDefault();
         const nome = registerNome.value;
         const email = registerEmail.value;
@@ -107,8 +108,8 @@ if(registerForm){
 
         }
         try{
-            SubmitRegistro.disabled = true;
-            SubmitRegistro.textContent = 'Registrando...';
+            registerBtn.disabled = true;
+            registerBtn.textContent = 'Registrando...';
 
             const response = await fetch(`${API_URL}/Auth/register`, {
                 method: 'POST',
@@ -125,8 +126,8 @@ if(registerForm){
         } catch(error){
             mostrarMensagem(error, 'error');
         } finally{
-            SubmitRegistro.disabled = false;
-            SubmitRegistro.textContent = 'Registrar';
+            registerBtn.disabled = false;
+            registerBtn.textContent = 'Registrar';
         }
     });
 
